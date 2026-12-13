@@ -5,7 +5,7 @@ name: Hella Hacks redesign
 
 on:
   push:
-    branches: [main]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
