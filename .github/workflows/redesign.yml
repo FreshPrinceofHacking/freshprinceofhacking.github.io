@@ -1,0 +1,58 @@
+# Builds the Hella Hacks redesign (_redesign/) and publishes it with GitHub Pages.
+# It only publishes when Settings > Pages > Source is "GitHub Actions". While the source is
+# "Deploy from a branch", GitHub keeps serving the Minimal Mistakes site and this only checks the build.
+name: Hella Hacks redesign
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-redesign
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      live: ${{ steps.source.outputs.live }}
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build the site
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r _redesign/requirements.txt
+          .venv/bin/python _redesign/build.py _site_new
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site_new
+      - name: Check which site GitHub Pages serves
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          type=$(gh api "repos/${{ github.repository }}/pages" --jq .build_type 2>/dev/null || true)
+          echo "Pages source: ${type:-unknown}"
+          if [ "$type" = "legacy" ]; then
+            echo "live=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Built the redesign but did not publish it: Pages is set to deploy from a branch. To publish, set Settings > Pages > Source to GitHub Actions, then run this workflow again."
+          else
+            echo "live=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.live == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
