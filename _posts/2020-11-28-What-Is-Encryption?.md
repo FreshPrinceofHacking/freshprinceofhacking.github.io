@@ -113,7 +113,7 @@ Can you figure out what I was doing on Amazon? No, and that's the point. I used 
 
 In the grand scheme of keeping things private, cryptography has a long history of people coming up with ways to securely be able to implement ways of doing so. In modern computing, it has allowed the secure transfer of data between unknown parties and has kept us relatively safe. However, encryption itself isn't completely secure. Think of it as a tool to achieve some goal. With any tool, if it's used properly you will see great results. But if used improperly, it can present high risk of being potentially exposed and therefore useless. 
 
-Encryption is like a two-way sword; when it works, it really works. But that may mean it works too well in cases where you need to possibly get beyond the encryption to access certain information. Let me give an example: 
+Encryption is like a two-edged sword; when it works, it really works. But that may mean it works too well in cases where you need to possibly get beyond the encryption to access certain information. Let me give an example: 
 
 Let's say that you are an investigator trying to figure out information on a suspect's phone. The phone is locked with a passcode and there is a certain amount of attempts until the phone automatically wipes/locks itself permanently (a very common security measure for phones). To make matters worse, the suspect is deceased and nobody knows the passcode but them. Sounds like you have your work cut out for you. You can't just brute force your way into the phone, and the company that provided the phone has no way of accessing the data internally on it either. Sounds like a non-likely scenario, right?
 
