@@ -21,7 +21,7 @@ Well, no. And not because the information isn't out there. You just typed it in 
 
 ### Try Searching For...
 
-Let's back up for a second and talk about normal searches. When we go to google, we generally have an idea of what we want to search for. Suppose we want to look election news coverage. You might type in "election 2020" on google. Here are the results:
+Let's back up for a second and talk about normal searches. When we go to google, we generally have an idea of what we want to search for. Suppose we want to look up election news coverage. You might type in "election 2020" on google. Here are the results:
 
 ![Search1]({{ site.url }}{{ site.baseurl }}/assets/images/search1.png)
 
@@ -37,9 +37,9 @@ As you can see, these operators all have some purpose in enhancing a search. Mos
 
 ### Site:pentagon.gov Filetype:pdf Aliens Exist
 
-As silly as that search query may sound, it's not based too far off of what you can actually attempt to search for on google. Remember, google indexes **whatever information it can find**, which can sometimes includes government related documents. In this simple search, all we're looking for is any pdf document on pentagon.gov (not a real website btw) that contains anything related to aliens existing. As simple as this search is, we can see how powerful this could be if it were used applicably. 
+As silly as that search query may sound, it's not based too far off of what you can actually attempt to search for on google. Remember, google indexes **whatever information it can find**, which can sometimes include government related documents. In this simple search, all we're looking for is any pdf document on pentagon.gov (not a real website btw) that contains anything related to aliens existing. As simple as this search is, we can see how powerful this could be if it were used applicably. 
 
-The point of these searches are to find what may be hidden deep in google's indexes. We could easily flip this search and say "filetype:txt @gmail.com username and passwords" This would potentially give us usernames and passwords that are stored in text files relating to gmail.com email addresses. Of course, these sites hosting the information could be malicious in nature and/or old in which the information on it is no longer valid. Realistically, most of the credit card and social security information is going to be on the dark web, but you may find this information with a simple google dork! 
+The point of these searches is to find what may be hidden deep in google's indexes. We could easily flip this search and say "filetype:txt @gmail.com username and passwords" This would potentially give us usernames and passwords that are stored in text files relating to gmail.com email addresses. Of course, these sites hosting the information could be malicious in nature and/or old in which the information on it is no longer valid. Realistically, most of the credit card and social security information is going to be on the dark web, but you may find this information with a simple google dork! 
 
 It's safe to say if you're a hacker, google is probably going to be a very useful tool. In fact, there's a whole "google hacking database" hosted by [exploit-db.com](https://www.exploit-db.com/google-hacking-database) This website has a section that has user submitted google dorks that all do something different. The website also contains information about any recent exploits found by security researchers/security enthusiasts, as well as other varied cyber security content. I encourage you to take a look through it. 
 
