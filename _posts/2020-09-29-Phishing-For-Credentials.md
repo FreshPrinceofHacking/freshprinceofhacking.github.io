@@ -39,7 +39,7 @@ You should see this screen when the program starts:
 
 As you can see, SET comes with a bunch of options. We're going to focus on the first option, which is the Social-Engineering attacks. Enter "1" at the prompt and press enter on your keyboard. 
 
-You should now see this screeen:
+You should now see this screen:
 
 ![second]({{ site.url }}{{ site.baseurl }}/assets/images/secondpage.png)
 
@@ -87,7 +87,7 @@ We're done! But let's unpack what we just did...
 
 Hopefully now you're able to see how easy it is to set up a fake website to solicit credential information. As mentioned before, this is strictly a proof of concept. There's a lot the actual social engineering piece that we didn't go over. The reason for this is because there are quite a few different scenarios that we could have presented to our victim to get them to actually go to our website. 
 
-As it stands now, this attack will only work on the LAN that you are on. This means that people that are not connected to the wifi you're on (the greater internet), will not be able to see the site. This isn't very useful if your target isn't in the same geographical location. However, setting up port forwarding and making a few more configuratios can expand this attack.
+As it stands now, this attack will only work on the LAN that you are on. This means that people that are not connected to the wifi you're on (the greater internet), will not be able to see the site. This isn't very useful if your target isn't in the same geographical location. However, setting up port forwarding and making a few more configurations can expand this attack.
 
 Here's what an attacker might do in a real world scenario:
 
@@ -97,7 +97,7 @@ Here's what an attacker might do in a real world scenario:
 
 3. The attacker will craft the email to make it look like the victim needs to login to facebook for some purpose. If this is wide ranged attack, SET can also be used to mass send emails to many different people. A common phishing attempt may look like it's coming from the security or IT team from that organization claiming that you need to enter in your credentials for them to help. They can obfuscate their malicious website link with a link that looks more legitimate. The link will then redirect the user to the malicious website. 
 
-This is just one scenario of many that could be used to conduct these attacks. In any case, it doesn't take an advanced hacker to be able to get these attacks out there. The best way to defend against any of these attempts is to first always verify the website you are connecting to. If you do not see "https" in the browser, do not authenticate to that site, even if it claims it's legitimate. The second thing to do is never click on any links or attachments in emails that you do not trust. I have an [email security](https://freshprinceofhacking.github.io/privacy,%20security%20&%20safety/Email-Security/) article that goes into how to spot these kinds of emails. The last thing to do is always be aware of what you're doing. Common sense goes a long way protecting yourself agains cyber attacks. Hopefully by reading the other articles in this blog, you'll have a better understanding of what to look out for. 
+This is just one scenario of many that could be used to conduct these attacks. In any case, it doesn't take an advanced hacker to be able to get these attacks out there. The best way to defend against any of these attempts is to first always verify the website you are connecting to. If you do not see "https" in the browser, do not authenticate to that site, even if it claims it's legitimate. The second thing to do is never click on any links or attachments in emails that you do not trust. I have an [email security](https://freshprinceofhacking.github.io/privacy,%20security%20&%20safety/Email-Security/) article that goes into how to spot these kinds of emails. The last thing to do is always be aware of what you're doing. Common sense goes a long way protecting yourself against cyber attacks. Hopefully by reading the other articles in this blog, you'll have a better understanding of what to look out for. 
 
 Thank you for reading!
 

@@ -7,7 +7,7 @@ header:
   
 ---
 
-Torrenting, although somewhat of an old concept, is still very much relevant today. Often it is brought up in terms of illegal activity where you might torrent a new movie, video game or piece of softwware. While this can be true, the workings behind torrenting and how it functions are largely left unnocticed to the end user. In this article, I'll attempt to explain what torrenting is and how it affects cyber security.
+Torrenting, although somewhat of an old concept, is still very much relevant today. Often it is brought up in terms of illegal activity where you might torrent a new movie, video game or piece of software. While this can be true, the workings behind torrenting and how it functions are largely left unnoticed to the end user. In this article, I'll attempt to explain what torrenting is and how it affects cyber security.
 
 ### The Shortest Distance Between Two Points Is...
 
@@ -37,14 +37,14 @@ As we can see, each peer is connected to each other for sharing the resource the
 
 So we can find potential alien life using P2P networks. That's cool! But that doesn't help us understand how Bittorrent works. Now that we have a better overall understanding of how P2P networks work, we can start to talk about Bittorrent.
 
-Bittorent is just a **protocol** that uses P2P to operate. I briefly touched on what protocols were in [one of my articles](https://freshprinceofhacking.github.io/capture%20the%20flag/pentesting/Ports-&-Protocols/). Essentially, a protocol (in a computer sense) is method or way of communication. There are tons of protocols out there that devices use to communicater with each other and perform tasks. Bittorent is one of these protocols. So how does Bittorent actually work? First we'll need to explain some key concepts of Bittorrent:
+Bittorrent is just a **protocol** that uses P2P to operate. I briefly touched on what protocols were in [one of my articles](https://freshprinceofhacking.github.io/capture%20the%20flag/pentesting/Ports-&-Protocols/). Essentially, a protocol (in a computer sense) is method or way of communication. There are tons of protocols out there that devices use to communicate with each other and perform tasks. Bittorrent is one of these protocols. So how does Bittorrent actually work? First we'll need to explain some key concepts of Bittorrent:
 
 * **Seed**: This is the originating server that holds the original file to download and splits the file up into many pieces
 * **Tracker**: The tracker is part of a .torrent file that contains information on where the pieces of the file can be found
 * **Swarm**: The collection of peers that are currently involved in downloading and uploading the pieces across the P2P network
 * **Leech**: Non-seeders that do not continue to upload the pieces to other peers in the swarm
 
-1. The first step in how torrenting works is the client device connects to the Bittorrent network and requests the file from the seed. The seed that is hosting the file will give the client one of the pieces of the file to download. If there is no seed to give the file, the download will not commence. This is why seeding is very important concept in successfully downloading a file via Bittorent. Note that the seed hosting the file only has to make one copy available at the minimum. In a client server model, the website may have to host the file on many different servers to load balance where traffic is going to. This is costly, whereas the Bittorent method is cheaper overall. 
+1. The first step in how torrenting works is the client device connects to the Bittorrent network and requests the file from the seed. The seed that is hosting the file will give the client one of the pieces of the file to download. If there is no seed to give the file, the download will not commence. This is why seeding is very important concept in successfully downloading a file via Bittorrent. Note that the seed hosting the file only has to make one copy available at the minimum. In a client server model, the website may have to host the file on many different servers to load balance where traffic is going to. This is costly, whereas the Bittorrent method is cheaper overall. 
 
 2. The next step is that the client device will then check the tracker to see where other pieces of the file are, and will try to communicate with other peers in network to grab the remaining pieces over time. Not only is the device downloading pieces of data from its peers, it is also uploading pieces of the file it has to other peers simultaneously. This is why P2P networks are effective. If all the peers in the swarm are consistently downloading and uploading parts of the file, everyone in the swarm benefits. 
 
@@ -52,11 +52,11 @@ Bittorent is just a **protocol** that uses P2P to operate. I briefly touched on 
 
 As a small example, let's suppose our 4 computers above in the screenshot were all part of a torrent download. Peer 1 completes the download and is now added to the list of seeders, while Peers 2-4 are still downloading the file. The download speed for those peers rises significantly because they now have Peer 1 to distribute the entire file. If Peer 1 quits uploading, Peers 2-4 now don't have the means to get the file from another source, and have to rely on the original seed (some client somewhere) to once again give them the remaining pieces. 
 
-At a very high level, this is the process that Bittorent goes through in order for you to get the file you need. The entire protocol is based on the symbiotic relationship needed between peers in order to be most efficient. It only works well if everyone contributes. "The more the merrier" I guess is the right phrase to label this concept. This doesn't mean that Bittorenting or using P2P in general will always be faster than normal downloading, as we've gone over why this may not be the case. We've at least differentiated between the two ways and can see the pros and cons.  
+At a very high level, this is the process that Bittorrent goes through in order for you to get the file you need. The entire protocol is based on the symbiotic relationship needed between peers in order to be most efficient. It only works well if everyone contributes. "The more the merrier" I guess is the right phrase to label this concept. This doesn't mean that Bittorrenting or using P2P in general will always be faster than normal downloading, as we've gone over why this may not be the case. We've at least differentiated between the two ways and can see the pros and cons.  
 
 "Ok, that's interesting, but isn't BitTorrent illegal?"
 
-While its main use has been based on illegal downloads, the actual protocol itself is completely legal. The content you attempt to download is what seperates legal from illegal. It's all about how you use it. I have no doubt that some of you reading this have received "the letter" from either your ISP or educational instituion that they caught you illegally torrenting content. I'd argue that the need for torrenting is mostly phased out due to the amount of content that you have nowadays on various streaming platforms. Why risk getting caught downloading all the seasons of Game of Thrones when you can just pull up an app and watch it? Of course there is other content such as software and video games that still have a place in the torrenting world, but this is where you might want to be a little weary...
+While its main use has been based on illegal downloads, the actual protocol itself is completely legal. The content you attempt to download is what separates legal from illegal. It's all about how you use it. I have no doubt that some of you reading this have received "the letter" from either your ISP or educational institution that they caught you illegally torrenting content. I'd argue that the need for torrenting is mostly phased out due to the amount of content that you have nowadays on various streaming platforms. Why risk getting caught downloading all the seasons of Game of Thrones when you can just pull up an app and watch it? Of course there is other content such as software and video games that still have a place in the torrenting world, but this is where you might want to be a little weary...
 
 ### Why Is My Computer Slow? :(
 
@@ -64,7 +64,7 @@ Suppose you didn't care at all about getting caught and you want to download the
 
 "How?? This is a legitimate program, not a random unknown file."
 
-Well that's what you in fact just downloaded, a random file. Sure, it may be "Mircrosoft Office," but loaded within that program is a bunch of malicious code that serves to do some bad stuff. When you think about how hackers can spread malware, what better way to do that than by loading their code into legitimate applications where they've found **vulnerabilities** to exploit? They then can upload this as a torrent, knowing that the whole concept of P2P networks is to share with EVERYONE! This makes spreading malware very easy, especially if the torrent file is popular.    
+Well that's what you in fact just downloaded, a random file. Sure, it may be "Microsoft Office," but loaded within that program is a bunch of malicious code that serves to do some bad stuff. When you think about how hackers can spread malware, what better way to do that than by loading their code into legitimate applications where they've found **vulnerabilities** to exploit? They then can upload this as a torrent, knowing that the whole concept of P2P networks is to share with EVERYONE! This makes spreading malware very easy, especially if the torrent file is popular.    
 
 ![Oprah]({{ site.url }}{{ site.baseurl }}/assets/images/oprah2.jpeg)
 
@@ -74,7 +74,7 @@ This is also a main reason why torrenting is probably not the best every day pra
 
 As we can see here, Kali Linux, an OS that we're using in other parts of this blog, hosts one of its files on the main website. It has a direct download link as well as a torrent file we use. The hash (that long alphanumeric string) is a way to check to see if what we download coincides with what the creators know to be the original form of the file. Pretty legitimate. 
 
-Hopefully after reading this you have a good sense of what Bittorenting is and how it works. I encourage outside research on this as well.
+Hopefully after reading this you have a good sense of what Bittorrenting is and how it works. I encourage outside research on this as well.
 
 Thanks for reading!
 

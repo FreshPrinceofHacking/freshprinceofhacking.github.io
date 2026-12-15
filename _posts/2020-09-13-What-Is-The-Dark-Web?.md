@@ -25,7 +25,7 @@ There's actually a lot of content on the web that we don't want indexed....like 
 
 ### Come To The Dark Side
 
-So we've already established that the deep web is just the non-indexed content out there on world wide web. So what is the dark web specifically? Well, if you've heard the rumors about the content on the dark web, you might guess that it most certainly is not and DOES NOT want to be indexed for everyone to see. It's really just a subset of the deep web, with some special circumstances. Illicit activities ranging from drug sales, hiring hitmen, and purchashing stolen credit information is all fair game on the dark web. You can bet that the bad people are using whatever advanced cyber security tactics in order to stay hidden and continue to operate efficiently. 
+So we've already established that the deep web is just the non-indexed content out there on world wide web. So what is the dark web specifically? Well, if you've heard the rumors about the content on the dark web, you might guess that it most certainly is not and DOES NOT want to be indexed for everyone to see. It's really just a subset of the deep web, with some special circumstances. Illicit activities ranging from drug sales, hiring hitmen, and purchasing stolen credit information is all fair game on the dark web. You can bet that the bad people are using whatever advanced cyber security tactics in order to stay hidden and continue to operate efficiently. 
 
 To keep it short, the dark web can be accessed by using special software that is capable of connecting to the domains that hosts content. Most notably, the **TOR browser** is infamous for being the gate keeper to access the dark web. This software is free and is available to [download from its main site](https://www.torproject.org/). 
 
@@ -70,6 +70,6 @@ If anything, there's more pressure on companies to protect your information more
 * Viewing/downloading content from trusted sites 
 * Use some damn common sense
 
-The dark web is going to continue to exist for a long time to come, but that's not the only threat to cyber securtiy, rather another avenue the bad people use to do their activities. 
+The dark web is going to continue to exist for a long time to come, but that's not the only threat to cyber security, rather another avenue the bad people use to do their activities. 
 
 Thank you for reading! 

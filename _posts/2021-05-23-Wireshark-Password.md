@@ -23,7 +23,7 @@ Let's open up Wireshark to see what it looks like:
 
 ![Wiresharkmain]({{ site.url }}{{ site.baseurl }}/assets/images/wireshark.jpg)
 
-Looks confusing, right? Well, it is...but we'll get through this! This is Wireshark. It is an all purpose network packet analyzer that can show you connections being made over different interfaces. These interfaces can be a wireless card for example. For the purpose of this particular article, I'm only using my wireless card built into my machine. This means I can monitor network traffic coming from my device only, which for this example is more than enough. I captured network traffic on my wireleses card for about a couple of minutes to get the results.  
+Looks confusing, right? Well, it is...but we'll get through this! This is Wireshark. It is an all purpose network packet analyzer that can show you connections being made over different interfaces. These interfaces can be a wireless card for example. For the purpose of this particular article, I'm only using my wireless card built into my machine. This means I can monitor network traffic coming from my device only, which for this example is more than enough. I captured network traffic on my wireless card for about a couple of minutes to get the results.  
 
 What do you notice in the picture? Even if you don't understand the intricacies of the content, there are some key indicators that Wireshark is showing us. We can see the source, destination, protocol and information regarding the individual packets. This is highly useful in viewing the content we want to see. With Wireshark, we can inspect every single individual packet of a connection that has been captured. So let's do some investigating! 
 
@@ -56,7 +56,7 @@ Don't freak out! We can take precautions against hackers viewing our internet tr
 
 ![watchguard]({{ site.url }}{{ site.baseurl }}/assets/images/vpnguard.jpg)
 
-Now if we rerun Wireshark while we have a VPN turned on, we can now see these results. Because there are many different VPN services out there, yours may very slightly in how it's presented on Wireshark. The main point is that we no longer see unencrypted connections. The protocol "Watchguard" is a popular open source VPN protocol, which allows for encrypted tunneling to be set up between your device and the VPN server. Things like DNS records or anything else that might be able to identify network activity should in theory be protected. If we take a look at some sample traffic by following the stream of connections, we get something like this:
+Now if we rerun Wireshark while we have a VPN turned on, we can now see these results. Because there are many different VPN services out there, yours may vary slightly in how it's presented on Wireshark. The main point is that we no longer see unencrypted connections. The protocol "WireGuard" is a popular open source VPN protocol, which allows for encrypted tunneling to be set up between your device and the VPN server. Things like DNS records or anything else that might be able to identify network activity should in theory be protected. If we take a look at some sample traffic by following the stream of connections, we get something like this:
 
 ![vpnencrypt]({{ site.url }}{{ site.baseurl }}/assets/images/watchguard.jpg)
 

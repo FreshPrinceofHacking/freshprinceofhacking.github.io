@@ -35,7 +35,7 @@ Devices have to do this same kind of intro, but in a technical sense for many co
 * Virtualbox for emulation of Kali Linux
 * Wireless network adapter: TP-Link TL-WN722N
 * Wifite2: automated wifi hacking tool for linux systems
-* Aircrack: Wifi network security assesor 
+* Aircrack: Wifi network security assessor 
 
 ### The Attack
 
@@ -45,15 +45,15 @@ Once you have wifite installed and running, you should see this page:
 
 ![Wifite1]({{ site.url }}{{ site.baseurl }}/assets/images/wifite1.png)
 
-The great thing about wifite is that it will automatically put our wireless adapter into monitor mode. You can think of monitor mode like being able to listen to everything around you. The wireless adapter will be listening around to see which wireless networks are out there. You can put your adapater in and out of monitor mode as you see fit, but for these next few steps you'll need to keep it on.
+The great thing about wifite is that it will automatically put our wireless adapter into monitor mode. You can think of monitor mode like being able to listen to everything around you. The wireless adapter will be listening around to see which wireless networks are out there. You can put your adapter in and out of monitor mode as you see fit, but for these next few steps you'll need to keep it on.
 
-Wifite should automatically then start sniffing for wifi networks around you. Depending on the adapater you bought and where you are located, it may pull dozens of wifi networks around. Your screen should look like the following:
+Wifite should automatically then start sniffing for wifi networks around you. Depending on the adapter you bought and where you are located, it may pull dozens of wifi networks around. Your screen should look like the following:
 
 ![wifite2]({{ site.url }}{{ site.baseurl }}/assets/images/wifite2blur.jpg)
 
 For security reasons I have blurred out my neighbors' wifi networks and have only left my own. There's quite a bit to unpack here. Wifite has given me the name of the network (ESSID), the wifi channel, encryption type (WPA), signal strength, if it's WPS enabled, and how many clients are on the network. All of this information is important in choosing to select a potential target, especially the encryption type, signal strength and if WPS(Wifi Protected Setup) is enabled.
 
-Our main goal is to try to hack a target wifi network in order to gain credentials into the network. The encryption type will let us know how to attack the network. The signal strength will tell us how close or far we are away from the target. We can't hack a wifi network if we're not in range. WPS is a potential seperate way to attack the wifi network and gain access, but we will touchbase on that at the end of the article. 
+Our main goal is to try to hack a target wifi network in order to gain credentials into the network. The encryption type will let us know how to attack the network. The signal strength will tell us how close or far we are away from the target. We can't hack a wifi network if we're not in range. WPS is a potential separate way to attack the wifi network and gain access, but we will touchbase on that at the end of the article. 
 
 Continuing on, wifite will run through the wifi network lists until we give it a command to stop. If you press Ctrl+c, that should stop the search. You will then be asked to enter the number of the wifi network that you want to attack. Be careful, as you probably don't want to hack every wifi network in range. In this case, our network is located #6 on the list (channel of wifi has nothing to do with this number). Entering in 6 will bring up this screen:
 
@@ -86,7 +86,7 @@ The big question is, "Why would anyone hack my wifi?"
 It's not all bad news though! More than likely you don't have to worry this will even happen....that is if you use a long and complex password for your wifi network. Once a hacker has a handshake file, they no longer have to be online or near your access point to crack the password. They can take all of the time they need to crack the hash elsewhere. However, there's no way they're cracking a 20 character alphanumeric password with symbols in this lifetime, even with a powerful computer.
 
 
-Having weak wifi authentication can cause unwanted devices potentially on your network that could eat up bandwidth and/or be malicious in intent. For home networks, securing your wifi connection can be as easy as logging into your router and changing the password. If you don't know how to do that, google is your friend. You also are going to want to **turn off WPS** if it is enabled. We breifly mentioned WPS when we saw that wifite told us whether WPS was enabled or not. WPS is  simply just another way to access a wifi network. There is an 8 digit pin number that needs to be used in order to authenticate using WPS. It turns out that there are attacks against this in order to brute force the 8 digit code. Turn it off! 
+Having weak wifi authentication can cause unwanted devices potentially on your network that could eat up bandwidth and/or be malicious in intent. For home networks, securing your wifi connection can be as easy as logging into your router and changing the password. If you don't know how to do that, google is your friend. You also are going to want to **turn off WPS** if it is enabled. We briefly mentioned WPS when we saw that wifite told us whether WPS was enabled or not. WPS is  simply just another way to access a wifi network. There is an 8 digit pin number that needs to be used in order to authenticate using WPS. It turns out that there are attacks against this in order to brute force the 8 digit code. Turn it off! 
 
 Hopefully after reading this article you have a better sense of some tools used IRL to hack wifi, and how you can protect yourself at home. Thanks for reading!
 
