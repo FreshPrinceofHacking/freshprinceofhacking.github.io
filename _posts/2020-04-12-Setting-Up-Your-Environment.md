@@ -16,7 +16,7 @@ I have all 3 operating systems on different machines, but I'll be using my linux
 
 First thing you'll need to do is set up your virtualized environment.
 
-What is virtualization? Essentially, this is way to emulate other operating systems on your computer without having to buy specific hardware tied to that operating system. Long gone are the days where you'd have to buy another computer with an operating system pre-installed in order to see how it works. Now you can use your existing computer's resources and create a virtualized environment of pretty much any operating system you can think of. 
+What is virtualization? Essentially, this is a way to emulate other operating systems on your computer without having to buy specific hardware tied to that operating system. Long gone are the days where you'd have to buy another computer with an operating system pre-installed in order to see how it works. Now you can use your existing computer's resources and create a virtualized environment of pretty much any operating system you can think of. 
 
 If you go to the [Virtual Box downloads page](https://www.virtualbox.org/wiki/Downloads), you will be presented with this page:
 
@@ -59,7 +59,7 @@ First, go to your "settings" tab of the kali vm. From the new menu, click on the
 
 ![settings]({{ site.url }}{{ site.baseurl }}/assets/images/settings.png){: .full}
 
-Where you see "Attached to:" is the place you're going to click on and a drop-down menu will appear. There are a lot of options, all which have their own purpose. If you know networking to a decent extent, you should recognize or at least understand each networking type. For our purposes, we're going to want A) connectivity to the internet for our vm, and B) connectivity to each additional vm we have running. This is most easily done by choosing "bridged mode." 
+Where you see "Attached to:" is the place you're going to click on and a drop-down menu will appear. There are a lot of options, all of which have their own purpose. If you know networking to a decent extent, you should recognize or at least understand each networking type. For our purposes, we're going to want A) connectivity to the internet for our vm, and B) connectivity to each additional vm we have running. This is most easily done by choosing "bridged mode." 
 
 TL;DR: Bridged mode will make it look like our virtual machine is a separate device on the network, while being able to connect to the outside internet that our host machine (the computer running the virtual software) is using. Pretty neat, huh? As a separate device on our network, we can communicate with whoever else is on the network, including other guest vm's with the same network setting. MISSION ACCOMPLISHED!
 

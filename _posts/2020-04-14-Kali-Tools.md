@@ -6,14 +6,14 @@ categories:
 
 I mentioned in the last post that Kali (amongst other security distros) comes pre-packaged with a myriad of tools that are at your disposal. When performing pentests or CTF challenges, you'll be using these tools to complete your engagements. In fact, it's not uncommon to see professional pentesters create their own tools from scratch in order to complete some task. Fortunately for us, most if not all of the tools we'll need are either already in kali, or very simple to download and incorporate into our tool set. It's very important to understand what these tools do and how they may help you solve a task. If you were building a house, I'd expect you to know when to use a hammer vs a chainsaw for example. The same goes for hacking.
 
-**Warning:** These are real hacking tools that if used improperly and/or maliciously, could cause potential damage to a system. Please only use these in testing environments, or environments were you have permission to engage in such behavior. 
+**Warning:** These are real hacking tools that if used improperly and/or maliciously, could cause potential damage to a system. Please only use these in testing environments, or environments where you have permission to engage in such behavior. 
 {: .notice--warning} 
 
 ## Nmap
 
 This tool is going to be our swiss army knife for performing reconnaissance on a target(s). "Network mapper" or Nmap, is a very powerful tool that allows us to probe into a network for host discovery, port/service information, and vulnerability detection. As this relates to hacking, we can essentially find out which devices on a network are best for targeting. 
 
-A lot of movies and tv shows (Mr. Robot excluded) make hacking into networks and devices seem very simple. You click on a button, and BAM, you've "made it passed the firewall." However, in real life hacking these things take time, and it's important that we have a good understanding of where and how we're going to approach a target machine. The more information we have, the better off we'll be in the long run.
+A lot of movies and tv shows (Mr. Robot excluded) make hacking into networks and devices seem very simple. You click on a button, and BAM, you've "made it past the firewall." However, in real life hacking these things take time, and it's important that we have a good understanding of where and how we're going to approach a target machine. The more information we have, the better off we'll be in the long run.
 
 Port and service detection is where we're going to focus our attention. I have a post on ports and protocols that supplements this, so please go look at that for a more detailed explanation. I'm going to assume you've either read that or already have prior knowledge. 
 
@@ -41,7 +41,7 @@ John the Ripper is a password cracking tool that comes in handy quite often. It 
 
 ## Netcat
 
-Netcat is another powerful tool that will allow us to read and write data across a network using boh TCP and UDP. In our case, sometimes we will need to be able to create what's called a "listener," which will act as our connection back to a target machine. With Ncat, we can set up a listener over a specific port and have our shell connect back over that specific port. Don't worry if none of this makes sense just yet. 
+Netcat is another powerful tool that will allow us to read and write data across a network using both TCP and UDP. In our case, sometimes we will need to be able to create what's called a "listener," which will act as our connection back to a target machine. With Ncat, we can set up a listener over a specific port and have our shell connect back over that specific port. Don't worry if none of this makes sense just yet. 
 
 ## Nikto
 
@@ -53,10 +53,10 @@ Both of these tools will scan a web server for file directories based on a wordl
 
 ## Wireshark
 
-Wireshark is a powerful network packet analyzing tool that can be used to monitor traffic over a wifi/ethernet connection. You'll be able to see in depth what a particular packet contains based on various metrics of that packet. You may be even able to see sensitive information, such as passwords, cc info, etc. 
+Wireshark is a powerful network packet analyzing tool that can be used to monitor traffic over a wifi/ethernet connection. You'll be able to see in depth what a particular packet contains based on various metrics of that packet. You may even be able to see sensitive information, such as passwords, cc info, etc. 
 
 ## Burpsuite
 
-Burpsuite is a tool that lets us test web applications. We can test them in a variety of ways which include looking at all requests and responses between your browser the target application.
+Burpsuite is a tool that lets us test web applications. We can test them in a variety of ways which include looking at all requests and responses between your browser and the target application.
 
-I could go on for quite awhile with how many tools there are. However, I think we are ready to dive into a box to hack! 
+I could go on for quite a while with how many tools there are. However, I think we are ready to dive into a box to hack! 

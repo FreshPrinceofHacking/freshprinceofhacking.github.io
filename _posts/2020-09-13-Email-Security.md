@@ -30,7 +30,7 @@ Look at who this email is from. Very quickly this should raise some alarms. The 
 
 ![Apple1]({{ site.url }}{{ site.baseurl }}/assets/images/rsz_apple1.jpg)
 
-Well...I am poor, but chances are if you're a millennial reading this, you are too. But we're not so poor enough that we can't afford an apple account, which should sound very phishy to begin with. Apple does not charge you for having an apple account (they're free), unless you're paying for apps, buying extra storage for icloud, or purchasing some kind of apple product. If none of these apply to you, and you were to receive this email, you should automatically be wary. Let's give this email from "Apple" the benefit of the doubt though. It looks very legitimate, just like the Amazon email. Let's just get straight to the point and look at who's actually sending this email.
+Well...I am poor, but chances are if you're a millennial reading this, you are too. But we're not so poor that we can't afford an apple account, which should sound very phishy to begin with. Apple does not charge you for having an apple account (they're free), unless you're paying for apps, buying extra storage for icloud, or purchasing some kind of apple product. If none of these apply to you, and you were to receive this email, you should automatically be wary. Let's give this email from "Apple" the benefit of the doubt though. It looks very legitimate, just like the Amazon email. Let's just get straight to the point and look at who's actually sending this email.
 
 ![Apple2]({{ site.url }}{{ site.baseurl }}/assets/images/rsz_apple2.jpg)
 
@@ -62,10 +62,10 @@ I'll have a separate article on encryption and what this all actually does for d
 
 ### How to Stay Safe
 
-The three examples above are just a small amount of the kinds of phishing attempts out there. In more sophisticated attacks, you may see an email come from someone you actually know and trust. This attempt is called a **spoof**. Phishing is a form of spoofing but, but in spoofing the bad person usually will have compromised a legit email account. This makes it harder to differentiate the bad actor from the actual person. You'll typically see these kinds of attacks on companies, which may target high profile people in order to gain very sensitive information. Here are some things you can do to protect yourself on email to stay safe:
+The three examples above are just a small amount of the kinds of phishing attempts out there. In more sophisticated attacks, you may see an email come from someone you actually know and trust. This attempt is called a **spoof**. Phishing is a form of spoofing, but in spoofing the bad person usually will have compromised a legit email account. This makes it harder to differentiate the bad actor from the actual person. You'll typically see these kinds of attacks on companies, which may target high profile people in order to gain very sensitive information. Here are some things you can do to protect yourself on email to stay safe:
 
 * Do not click on any links or attachments from emails you aren't expecting to receive or that look suspicious
-* Always check the senders email address/email header information if you are suspicious about a particular email
+* Always check the sender's email address/email header information if you are suspicious about a particular email
 * If the email is malicious/sketchy, report it to the main company through their security team OR your own internal security team if this is within your company
 * Encrypt your emails if necessary, and make sure the other recipient has email encryption as well (may or may not apply to certain platforms)
 

@@ -11,7 +11,7 @@ Ransomware has easily become one of the most popular cyber security threats over
 
 ### Ransom Note
 
-Probably somewhat of an obvious motivation for hackers is financial gain. We've seen countless times in the news (or you may have experienced it yourself) when hackers have stolen credit card information, or other financial documents in order to get some sort of monetary value out of their hack. In fact, it is estimated that by 2025 cybercrime is going to cost the world up to [10.5 trillion dollars annually](https://cybersecurityventures.com/hackerpocalypse-cybercrime-report-2016/). That's not a small number. That's about roughly 1/9th of the world's GDP, and about **half of the United State's GDP**. 
+Probably somewhat of an obvious motivation for hackers is financial gain. We've seen countless times in the news (or you may have experienced it yourself) when hackers have stolen credit card information, or other financial documents in order to get some sort of monetary value out of their hack. In fact, it is estimated that by 2025 cybercrime is going to cost the world up to [10.5 trillion dollars annually](https://cybersecurityventures.com/hackerpocalypse-cybercrime-report-2016/). That's not a small number. That's about roughly 1/9th of the world's GDP, and about **half of the United States' GDP**. 
 
 When it comes to hacking, we need to think more broadly about what represents value. In the real world we have tangible things that are worth value depending on who the thing belongs to; jewelry, artifacts, shoes, etc. If we're thieves, this is what we may target. In cyber space things change a bit. A document that contains personal information may be considered valuable. In the case of many companies all over the globe, intellectual property stored on a server is a great example of something that is considered a high valued asset. To a hacker, these are all items that stand out as good targets. 
 
@@ -33,7 +33,7 @@ The WannaCry ransomware attack was very unique in the fact that it used vulnerab
 
 The final component of all ransomware is the ransom part. Depending on the type of ransomware, you may see different amounts of money being asked for by the hackers. These ransoms can go from a couple hundred dollars to the hundreds of thousands (even millions in some cases). If a company has been breached, you have to think of the ransom in addition to the downtime the company experienced. For businesses, time is literally money. It may cost a company more money to recover what they lost as opposed to the ransom payment itself. [Here's a great article](https://www.comparitech.com/antivirus/ransomware-statistics/) detailing ransomware specific attacks and the various entities it has affected. 
 
-Most ransomware attacks will demand payment in the form of **cryptocurrency**. TL;DL, cryptocurrency is a form of online currency that can be used to purchase things. Bitcoin is a prime example of a well known cryptocurrency. Part of the lure of cryptocurrency is in its ability to keep a buyer/seller anonymous in the transaction. While bitcoin itself is not anonymous, hackers will use methods to route their bitcoin through various places to throw investigators off. Remember, they're not trying to get caught, and precautions against that are necessary. 
+Most ransomware attacks will demand payment in the form of **cryptocurrency**. TL;DR, cryptocurrency is a form of online currency that can be used to purchase things. Bitcoin is a prime example of a well known cryptocurrency. Part of the lure of cryptocurrency is in its ability to keep a buyer/seller anonymous in the transaction. While bitcoin itself is not anonymous, hackers will use methods to route their bitcoin through various places to throw investigators off. Remember, they're not trying to get caught, and precautions against that are necessary. 
 
 ### We caught you...
 
@@ -47,7 +47,7 @@ Nonetheless they ask you for payment in the form of either cryptocurrency or gif
 
 ### Back that A:\SS up
 
-Unlike in the real world, having two of something very unique is trivial in cyber space. I can easily copy sensitive documents or entire hard drives of information and put it somewhere else. I cannot do this with a historical artifact for example. Having a backup of your files can make the difference between complete ruin and a simple system reimaging. Of course, backing up your files has more applications than just a reaction against ransomware. Part of having good cyber hygiene is keeping the availability of your systems high. This way way if you run an organization and are hit with ransomware or another disaster, you can easily reimage and transfer the backup(s) to the machine(s) involved. 
+Unlike in the real world, having two of something very unique is trivial in cyber space. I can easily copy sensitive documents or entire hard drives of information and put it somewhere else. I cannot do this with a historical artifact for example. Having a backup of your files can make the difference between complete ruin and a simple system reimaging. Of course, backing up your files has more applications than just a reaction against ransomware. Part of having good cyber hygiene is keeping the availability of your systems high. This way, if you run an organization and are hit with ransomware or another disaster, you can easily reimage and transfer the backup(s) to the machine(s) involved. 
 
 Whether you choose to use a physical backup or cloud, you should make sure those are kept properly secure:
 
@@ -59,7 +59,7 @@ Pros
 
 Cons
 1. If your only physical backup is compromised(breaks, stolen, etc.), you're screwed
-2. You many have to add more hardware to keep up with storage needs, which may be costly
+2. You may have to add more hardware to keep up with storage needs, which may be costly
 
 **Cloud Backup(Google, Dropbox, etc.)**:
 
@@ -71,7 +71,7 @@ Cons
 1. If the internet is not accessible, you cannot access your data
 2. Subject to potential cloud storage vulnerabilities on the internet
 
-For individuals, backuping your important files such as photos or messages might just be as simple as using iCloud or another program. You can also buy an extended hard drive for your personal computer and backup all important files to it if you prefer having physical storage. For companies, a lot more needs to be put into the backup and recovery process. Ideally, using a hybrid method of physical and cloud storage is the preferred way to go. Data loss, in most cases, is a company's highest priority. This is why it is pivotal that there is a plan of action in case of emergencies such as ransomware or a natural disaster. 
+For individuals, backing up your important files such as photos or messages might just be as simple as using iCloud or another program. You can also buy an extended hard drive for your personal computer and backup all important files to it if you prefer having physical storage. For companies, a lot more needs to be put into the backup and recovery process. Ideally, using a hybrid method of physical and cloud storage is the preferred way to go. Data loss, in most cases, is a company's highest priority. This is why it is pivotal that there is a plan of action in case of emergencies such as ransomware or a natural disaster. 
 
 ### Wear a mask!
 

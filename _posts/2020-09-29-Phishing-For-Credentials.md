@@ -14,13 +14,13 @@ We want to gain a user's Facebook login credentials. If we get these credentials
 
 ### Concept
 
-**Social engineering** is the art of using deception for the purpose of fraudulently gaining sensitive information. An example of social engineering is pretending to be someone in order to illicit a certain response. This can be in real life or in cyber space. 
+**Social engineering** is the art of using deception for the purpose of fraudulently gaining sensitive information. An example of social engineering is pretending to be someone in order to elicit a certain response. This can be in real life or in cyber space. 
 
 Example: If I'm working in the front building of a company, I may let through a wide variety of people throughout the day. Suppose a hacker came into the building, announced to me that they were trying to get further into the building to find a server room to do their malicious deed. I'm probably not going to let them through, and most likely I'm going to call the police. 
 
 Now let's say this same hacker pretended to be a UPS delivery driver. They could easily walk in and say they have to deliver a package for a certain floor. If I'm not doing my job correctly by verifying their identity properly, they could gain access. They would have effectively bypassed the physical security protocol of not allowing any unauthorized people in the building. 
 
-Of course there are more clever ways of using social engineering. In this case, we want to fool the user in believing that the request for logging into their facebook account looks legitimate. Easier said that done...
+Of course there are more clever ways of using social engineering. In this case, we want to fool the user into believing that the request for logging into their facebook account looks legitimate. Easier said than done...
 
 
 ### Tools Used
@@ -43,7 +43,7 @@ You should now see this screen:
 
 ![second]({{ site.url }}{{ site.baseurl }}/assets/images/secondpage.png)
 
-Again, we see a lot different options for the different kinds of attacks we can perform. This is a VERY powerful tool, and if you know what you're doing (or don't for that matter), you can do some malicious things. Because we want to focus on a website for this specific attack, we're going to choose the second option on the list. Enter "2" and press enter on your keyboard. 
+Again, we see a lot of different options for the different kinds of attacks we can perform. This is a VERY powerful tool, and if you know what you're doing (or don't for that matter), you can do some malicious things. Because we want to focus on a website for this specific attack, we're going to choose the second option on the list. Enter "2" and press enter on your keyboard. 
 
 You will be on this screen next:
 
@@ -55,7 +55,7 @@ Ughh another screen with yet more options. This time just select "3" and press e
 
 ![fourth]({{ site.url }}{{ site.baseurl }}/assets/images/fourthpage.png)
 
-We're getting closer! We now have options to specify the different kinds of sites we can choose to try duplicate. Depending on the creativity of the user, they may have a custom site that they want to use for this attack. For us, we're lazy and we just kinda want the tool to do everything for us. So we're going to choose the second option and hit enter on the keyboard.
+We're getting closer! We now have options to specify the different kinds of sites we can choose to try to duplicate. Depending on the creativity of the user, they may have a custom site that they want to use for this attack. For us, we're lazy and we just kinda want the tool to do everything for us. So we're going to choose the second option and hit enter on the keyboard.
 
 Here is the final screen we need to worry about:
 
@@ -85,7 +85,7 @@ We're done! But let's unpack what we just did...
 
 ### Conclusion
 
-Hopefully now you're able to see how easy it is to set up a fake website to solicit credential information. As mentioned before, this is strictly a proof of concept. There's a lot the actual social engineering piece that we didn't go over. The reason for this is because there are quite a few different scenarios that we could have presented to our victim to get them to actually go to our website. 
+Hopefully now you're able to see how easy it is to set up a fake website to solicit credential information. As mentioned before, this is strictly a proof of concept. There's a lot of the actual social engineering piece that we didn't go over. The reason for this is because there are quite a few different scenarios that we could have presented to our victim to get them to actually go to our website. 
 
 As it stands now, this attack will only work on the LAN that you are on. This means that people that are not connected to the wifi you're on (the greater internet), will not be able to see the site. This isn't very useful if your target isn't in the same geographical location. However, setting up port forwarding and making a few more configurations can expand this attack.
 
@@ -95,7 +95,7 @@ Here's what an attacker might do in a real world scenario:
 
 2. The attacker could use a variety of tactics to host their malicious website on the internet. This could include everything from hijacking existing domains, to using registered domains they've bought. They can also utilize compromised machines to do various activities as well, so the possibilities are endless. 
 
-3. The attacker will craft the email to make it look like the victim needs to login to facebook for some purpose. If this is wide ranged attack, SET can also be used to mass send emails to many different people. A common phishing attempt may look like it's coming from the security or IT team from that organization claiming that you need to enter in your credentials for them to help. They can obfuscate their malicious website link with a link that looks more legitimate. The link will then redirect the user to the malicious website. 
+3. The attacker will craft the email to make it look like the victim needs to login to facebook for some purpose. If this is a wide-ranging attack, SET can also be used to mass send emails to many different people. A common phishing attempt may look like it's coming from the security or IT team from that organization claiming that you need to enter in your credentials for them to help. They can obfuscate their malicious website link with a link that looks more legitimate. The link will then redirect the user to the malicious website. 
 
 This is just one scenario of many that could be used to conduct these attacks. In any case, it doesn't take an advanced hacker to be able to get these attacks out there. The best way to defend against any of these attempts is to first always verify the website you are connecting to. If you do not see "https" in the browser, do not authenticate to that site, even if it claims it's legitimate. The second thing to do is never click on any links or attachments in emails that you do not trust. I have an [email security](https://freshprinceofhacking.github.io/privacy,%20security%20&%20safety/Email-Security/) article that goes into how to spot these kinds of emails. The last thing to do is always be aware of what you're doing. Common sense goes a long way protecting yourself against cyber attacks. Hopefully by reading the other articles in this blog, you'll have a better understanding of what to look out for. 
 

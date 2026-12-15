@@ -10,7 +10,7 @@ So you want to learn how to hack and cause mischief on the internet? Well, this 
 
 This isn't the capture the flag you're used to from elementary school. I miss those days :(
 
-Instead we're talking about a challenge that is all about hacking your way through a machine to find a flag. This flag is usually a text file with either a hint on how to get the next flag or it could be some sort of value you have to submit proving that you found the flag. This is great way for people to test out their hacking skills amongst various different systems (windows, linux, etc.), and some of them are actually pretty fun. Most, if not all of the time, these challenges will require you to gain root access in order to access the last flag. You can think of gaining "root access" as having the highest privileges on that machine to do literally anything you want.
+Instead we're talking about a challenge that is all about hacking your way through a machine to find a flag. This flag is usually a text file with either a hint on how to get the next flag or it could be some sort of value you have to submit proving that you found the flag. This is a great way for people to test out their hacking skills amongst various different systems (windows, linux, etc.), and some of them are actually pretty fun. Most, if not all of the time, these challenges will require you to gain root access in order to access the last flag. You can think of gaining "root access" as having the highest privileges on that machine to do literally anything you want.
 
 
 # Pentesting?

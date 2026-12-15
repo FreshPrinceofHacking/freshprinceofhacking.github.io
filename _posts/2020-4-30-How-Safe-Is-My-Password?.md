@@ -10,9 +10,9 @@ This question is probably one that is most asked when it comes to ensuring your 
 
 ### Password: password 
 
-I think we can all agree that using "password" for your password is not a good idea. Most websites won't even let you use that password without throwing in some numbers and symbols. But how are hackers able to figure out your password? It seems every other month there is a major security breach at a company, and millions of peoples' information is compromised, including site passwords. How is the website actually storing these passwords for protection?
+I think we can all agree that using "password" for your password is not a good idea. Most websites won't even let you use that password without throwing in some numbers and symbols. But how are hackers able to figure out your password? It seems every other month there is a major security breach at a company, and millions of people's information is compromised, including site passwords. How is the website actually storing these passwords for protection?
 
-Are websites keeping the passwords in **plaintext** (the original form)? Are they encrypting them? Where are the passwords being held? These are important questions think about considering the vast amount of services you may have accounts with. It would be great if we knew passwords were stored in a manner that A) made them difficult to get to, and B) even if they were compromised, the hacker still couldn't decipher the passwords easily.
+Are websites keeping the passwords in **plaintext** (the original form)? Are they encrypting them? Where are the passwords being held? These are important questions to think about considering the vast amount of services you may have accounts with. It would be great if we knew passwords were stored in a manner that A) made them difficult to get to, and B) even if they were compromised, the hacker still couldn't decipher the passwords easily.
 
 Assuming our database is secure, our passwords still need to be stored in a proper form to ease our concerns about a potential compromise. Encryption sounds like the right answer, but let's talk about hashing for a bit...
 
@@ -81,7 +81,7 @@ The shorter and less complex your password is, the easier it is to potentially c
 
 ![aint]({{ site.url }}{{ site.baseurl }}/assets/images/aint.jpeg)
 
-Length is the key factor in keeping passwords secure, but remember, dictionary attacks might still be a viable way to crack your password. Even if you have a long password, if it somehow has been added to a list of common passwords on the internet, it is subject to cracking. Case and point, the password 'aaaaaaaaaaaaaaaZZZZ' is technically a secure password even though it looks very simple. It will take a very long time to bruteforce it starting from scratch, but could only take a few seconds to use a dictionary attack to crack it. Hence, this is why we need a little more complexity to reduce the likelihood of it being on a list somewhere.
+Length is the key factor in keeping passwords secure, but remember, dictionary attacks might still be a viable way to crack your password. Even if you have a long password, if it somehow has been added to a list of common passwords on the internet, it is subject to cracking. Case in point, the password 'aaaaaaaaaaaaaaaZZZZ' is technically a secure password even though it looks very simple. It will take a very long time to bruteforce it starting from scratch, but could only take a few seconds to use a dictionary attack to crack it. Hence, this is why we need a little more complexity to reduce the likelihood of it being on a list somewhere.
 
 It can be really hard to come up with a long and complex password that you'll A) remember and B) know is secure. This is why it is highly recommended that you get a **password manager** in order to increase your own security posture. Not only will a password manager make your life easier in storing all of your passwords, they also can be used to generate secure passwords based on any criteria needed by the user. Consider getting one! 
 
@@ -91,7 +91,7 @@ Some popular password managers:
 * [LastPass](https://www.lastpass.com/)
 * [1Password](https://1password.com/)
 
-I recommended looking these up and see which one works for you. Most have free versions and are compatible with most OS's. There may even be a mobile app version as well. 
+I recommend looking these up and seeing which one works for you. Most have free versions and are compatible with most OS's. There may even be a mobile app version as well. 
 
 Thanks for reading! 
 
