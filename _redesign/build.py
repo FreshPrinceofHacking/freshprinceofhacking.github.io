@@ -48,7 +48,7 @@ def slugify(s):
 # A post left out of every track still gets a page, under "Off track".
 TRACKS = [
     ("start-here", "Start here", "Everyone", "Who's writing, the ground rules, and what this blog is about.",
-     ["welcome", "disclaimer", "what-the-hell-is-what-the-hack"]),
+     ["welcome", "disclaimer"]),
     ("the-basics", "The basics", "Beginner", "How the internet's plumbing works: ports, VPNs, encryption, torrents, the dark web and ransomware.",
      ["ports-protocols", "what-is-a-vpn", "what-is-encryption", "what-is-bittorrent", "what-is-the-dark-web", "what-is-ransomware"]),
     ("stay-safe", "Stay safe", "Beginner", "Lock down your own accounts and devices: passwords, two-factor, email, phones and antivirus.",
@@ -371,6 +371,7 @@ for p in posts.values():
 for old, new in [("categories", "/tracks.html"), ("posts", "/posts.html"), ("_pages/about", "/about.html"),
                  ("about", "/about.html"), ("_pages/splash-page", "/")]:
     redirect(old, new)
+redirect("what the hack/What-The-Hell-Is-What-The-Hack", "/tracks.html")  # removed post: old links land on the tracks page
 for n in range(2, math.ceil(N / (cfg.get("paginate") or 5)) + 1):  # the old home page's /page2/, /page3/ ...
     redirect(f"page{n}", "/posts.html")
 
