@@ -1,0 +1,14 @@
+# Weekly checks for newer versions of the tools that build the site.
+# Dependabot only opens pull requests; nothing changes until you merge one.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"   # the steps in .github/workflows/
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+  - package-ecosystem: "pip"              # Markdown and PyYAML in _redesign/requirements.txt
+    directory: "/_redesign"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
