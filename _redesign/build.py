@@ -263,16 +263,9 @@ rows = "".join(
 cmd1, cmd2 = "ls tracks/", "./next"
 first = order[0]
 L1, L2 = posts[COVER[0]], posts[COVER[1]]
-wth_intro = posts.get("what-the-hell-is-what-the-hack")
-wth = [p for p in sorted(posts.values(), key=lambda p: p["date"]) if "What The Hack" in p["cats"] and p is not wth_intro]
-wth_paras = [text_of(x) for x in re.findall(r"<p>(.*?)</p>", wth_intro["html"], re.S) if text_of(x)] if wth_intro else []
-entries = "".join(
-    f'<a class="entry" href="p/{p["slug"]}.html" data-slug="{p["slug"]}"><div><h3>{esc(p["title"])}</h3><span class="r">{fmt(p["date"])} &middot; {p["mins"]} min</span></div><p>{esc(p["ex"])}</p></a>'
-    for p in wth)
 recent = "".join(
     f'<a href="p/{p["slug"]}.html" data-slug="{p["slug"]}"><span class="d">{p["date"].isoformat()}</span><span class="t">{esc(p["title"])}</span><span class="k">{esc(track_name(p))}</span></a>'
     for p in by_date[:6])
-intro_link = f'<p><a class="more" href="p/{wth_intro["slug"]}.html">Read the intro →</a></p>' if wth_intro else ""
 main = f"""<main>
 <section class="hero"><div class="wrap">
 <div class="hl"><h1>Hella Hacks</h1>
@@ -292,12 +285,6 @@ main = f"""<main>
 <div class="cov-txt"><h3><a href="p/{L1['slug']}.html">{esc(L1['title'])}</a></h3><p>{esc(L1['ex'])}</p>
 <ol class="parts"><li data-slug="{L1['slug']}"><a href="p/{L1['slug']}.html"><span class="n">Part 1</span><span class="t">{esc(L1['title'])}</span><span class="r">{L1['mins']} min</span></a></li>
 <li data-slug="{L2['slug']}"><a href="p/{L2['slug']}.html"><span class="n">Part 2</span><span class="t">{esc(L2['title'])}</span><span class="r">{L2['mins']} min</span></a></li></ol></div></div>
-</div></section>
-
-<section class="band fog"><div class="wrap col">
-<div class="col-intro"><h2 class="sh">What The Hack</h2><img src="assets/images/nickyoung.jpg" alt="Confused face meme" loading="lazy">
-{''.join(f'<p>{esc(x)}</p>' for x in wth_paras[:2])}{intro_link}</div>
-<div class="entries">{entries}</div>
 </div></section>
 
 <section class="band"><div class="wrap duo">
